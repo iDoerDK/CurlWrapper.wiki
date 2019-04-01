@@ -6,7 +6,7 @@ Examples of declarations and defines
 * Declare external functions with the proper signature - Please be aware that this is for Lotusscript running on a 64bit Linux platform hence the use of "double" as container for a pointer as opposed to long for a 32 bit platform
 
 * See examples of using these functions on the subpage here https://github.com/iDoerDK/CurlWrapper/wiki/Using-the-CurlWrapper-functions-from-Lotusscript
-
+```
 Declare Function NotesCurlEasyInit Lib "libCurlWrapper.so" Alias "notes_curl_easy_init" () As Long
 Declare Function NotesNativeCurlHandle Lib "libCurlWrapper.so" Alias "notes_get_native_curl_handle" (ByVal notes_curl_handle As Long) As Double
 Declare Sub NotesCurlEasyCleanup Lib "libCurlWrapper.so" Alias "notes_curl_easy_cleanup" (ByVal curl As Long)
@@ -45,3 +45,4 @@ Const CURLINFO_RESPONSE_CODE = &H200002 ' https://github.com/curl/curl/blob/mast
 Const CURLE_OK                       =  0
 Const CURLE_COULDNT_RESOLVE_HOST     =  6
 Const CURLE_OPERATION_TIMEDOUT       = 28 ' the timeout time was reached
+```
