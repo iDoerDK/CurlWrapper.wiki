@@ -1,3 +1,4 @@
+```
 Dim CurlNo as Long ' Notes friendly handles are just integers pointing into an array so Long will do fine.
 Dim CulHandle as Double ' Pointer storag for 64bit Domino Linux server
 Dim ret_string as String
@@ -38,6 +39,7 @@ rc_string = NotesCurlEasyGetInfoChar(CurlNo, CURLINFO_EFFECTIVE_URL)
 
 'Cleanup and release the slot and the underlying memory structures for reuse
 Call NotesCurlEasyCleanup(CurlNo)
+```
 
 
 
